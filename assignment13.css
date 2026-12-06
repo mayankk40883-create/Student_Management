@@ -1,0 +1,50 @@
+body{
+    background-color: #f9f9f9;
+    color:#333;
+    margin: 20px;
+}
+.title{
+    font-size: 32px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.paragraph{
+    font-size: 18px;
+    font-weight: 300;
+    text-align: center;
+    text-decoration: double;
+}
+.small-text{
+    font-size: 12px;
+
+}
+.large-text{
+    font-size: 12px;
+}
+.small-text{
+    font-weight: bold;
+}
+.large-text{
+    font-style: italic;
+}
+.underline-text{
+    text-decoration: underline;
+}
+.line-through-text{
+    text-decoration: line-through;
+}
+.uppercase-text{
+    text-transform: uppercase;
+}
+.letter-spacing{
+    letter-spacing: 3px;
+}
+.word-spcing{
+    word-spacing: 10px;
+}
+.center-text{
+    font-size: 20px;
+    text-shadow: 2px  2px 5px rgba(11,11,11,0.3);
+}

@@ -1,0 +1,23 @@
+/* .parent{
+    width: 200px;
+    height: 200px;
+    border: 2px solid  blue;
+}
+
+
+
+.absolute-box{
+    height: 200px;
+    width: 200px;
+    border:2px solid blue;
+    padding: 10px;
+    top:30px;
+    left:50px;
+} */
+.fixed-header{
+    top:0%
+    
+    width: 100%;
+    background-color: orangered;
+    padding: 10px;
+}
